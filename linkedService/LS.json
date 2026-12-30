@@ -1,0 +1,10 @@
+{
+	"name": "LS",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://caresyncsa.dfs.core.windows.net/"
+		}
+	}
+}
